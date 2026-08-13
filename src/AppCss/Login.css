@@ -1,0 +1,66 @@
+/* Login.css */
+
+
+.login-container {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+}
+
+.login-card {
+ width: 400px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 20);
+ border-radius: 20px;
+ overflow: hidden;
+ background-color: ghostwhite;
+ color: black;
+ font-weight: bold;
+ /* Makes the font bold */
+}
+
+.logo-image {
+ width: 200px;
+ height: auto;
+ background-color: white;
+ padding: 30px;
+ border-radius: 30%;
+}
+
+.form-control-custom {
+ border-radius: 20px;
+ padding: 20px;
+ border: 2px solid #ced4da;
+}
+
+.login-button {
+ border-radius: 20px;
+ padding: 10px;
+ font-weight: bold;
+}
+
+.alert-danger {
+ border-radius: 20px;
+ color: red;
+}
+
+/* Additional styling for better user experience */
+.card-body {
+ padding: 3rem;
+}
+
+.text-center {
+ text-align: center;
+}
+
+.mt-3 {
+ margin-top: 1rem !important;
+}
+
+.mb-4 {
+ margin-bottom: 2.5rem !important;
+}
+
+.w-100 {
+ width: 100% !important;
+}

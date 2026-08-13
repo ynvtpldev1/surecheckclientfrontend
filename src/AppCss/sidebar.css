@@ -1,0 +1,54 @@
+/* Sidebar.css */
+
+.sidebar-container {
+ display: start;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ background-color: white;
+}
+
+.sidebar-card {
+ width: 200px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+ border-radius: 20px;
+ overflow: hidden;
+ background-color: ghostwhite;
+ color: black;
+ font-weight: bold;
+}
+
+.logo-image {
+ width: 100%;
+ height: auto;
+ background-color: white;
+ padding: 20px;
+ border-radius: 30%;
+ margin-bottom: 20px;
+}
+
+.nav-link-custom {
+ padding: 10px;
+ border: 2px solid #ced4da;
+ margin: 5px 0;
+ color: white;
+ text-align: center;
+ text-decoration: none;
+ display: block;
+ width: 100%;
+ background-color: black;
+}
+
+.nav-link-custom:hover {
+ background-color: #ced4da;
+ color: black;
+}
+
+.submenu {
+ padding-left: 1px;
+}
+
+.text-center {
+ text-align: center;
+}
